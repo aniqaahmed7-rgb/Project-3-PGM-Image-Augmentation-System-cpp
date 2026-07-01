@@ -1,0 +1,15 @@
+*.exe
+*.o
+*.obj
+*.out
+
+.vscode/
+.idea/
+
+Debug/
+Release/
+
+x64/
+x86/
+
+*.log
